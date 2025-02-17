@@ -13,7 +13,7 @@
 ---
 
 ## 🕛 (0:00 - 0:30) Introduction - Speaker 1
-*"Hi everyone, we’re [Team Name], and this is Routine Radar. Our project was inspired by the common struggle students face in managing their time effectively. We often plan our schedules but fail to stick to them. Routine Radar helps bridge that gap by tracking your online activities and comparing them to your planned schedule, giving you a clear picture of how well you're following through."*
+*"Hi everyone, we’re Hacktivate, and this is Routine Radar. Our project was inspired by the common struggle students face in managing their time effectively. We often plan our schedules but fail to stick to them. Routine Radar helps bridge that gap by tracking your online activities and comparing them to your planned schedule, giving you a clear picture of how well you're following through."*
 
 ---
 
